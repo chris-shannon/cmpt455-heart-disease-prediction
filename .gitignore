@@ -21,7 +21,8 @@ env/
 .idea/
 
 # Data you can regenerate
-data/processed/
+data/processed/*
+!data/processed/heart_disease_imputed.csv.zip
 data/raw/*.csv
 .venv/
 
