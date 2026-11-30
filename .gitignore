@@ -23,6 +23,10 @@ env/
 # Data you can regenerate
 data/processed/*
 !data/processed/heart_disease_imputed.csv.zip
+!data/processed/heart_disease_train.csv.zip
+!data/processed/heart_disease_test.csv.zip
+!data/processed/heart_disease_pca_train.csv.zip
+!data/processed/heart_disease_pca_test.csv.zip
 data/raw/*.csv
 .venv/
 
