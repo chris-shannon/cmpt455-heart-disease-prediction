@@ -10,6 +10,18 @@ Keep it in zipped form
 
 Place it in  `data/raw/` folder
 
+If the data/raw/ and figure folders are missing, create them from the project root:
+
+```bash
+mkdir -p data/raw data/processed data/post-feature-selection figures/eda figures/preprocessing figures/modeling
+```
+
+On Windows (PowerShell):
+
+```powershell
+mkdir data/raw, data/processed, data/post-feature-selection, figures/eda, figures/preprocessing, figures/modeling -Force
+```
+
 ## Setup
 
 From the project root:
@@ -28,23 +40,11 @@ py -3 -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-## Start Jupyter
-
-With the environment activated, from the project root:
-
-```bash
-jupyter notebook
-```
-
-This opens Jupyter in your browser, using the library versions from `requirements.txt`. (Alternatively, open the folder in VS Code and select the `.venv` kernel.)
 
 ## Run the notebooks
-The order is:
-- `3.2 preprocessing.ipynb`
-- `3.1 exploration.ipynb`
-- `4 modeling.ipynb`
-
-(3.2 runs before 3.1 as 3.1 compares cleaned to raw data)
+Run the notebooks in this order (the second uses files the first creates):
+1. `exploration and preprocessing.ipynb`: exploratory data analysis, cleaning and preprocessing; writes the processed data to `data/processed/`
+2. `analysis and evaluation.ipynb`: clustering, outlier detection, feature selection, classification and hyperparameter tuning
 
 ## Deactivate the environment
 
