@@ -4,9 +4,11 @@ This project explores and models heart-disease data with Jupyter notebooks.
 
 We are using the [Kaggle: Personal Key Indicators of Heart Disease](https://www.kaggle.com/datasets/kamilpytlak/personal-key-indicators-of-heart-disease/data) dataset.
 
-The 2022 dataset with missing data is included in compressed form as `data/raw/heart_2022_with_nans.csv.zip`
+We want heart_2022_with_nans.csv.zip. It is the second data set on page as time of writing.
 
-Processed data is also included in `data/processed` and  `data/post-feature-selection` which is created by running `3.2 preprocessing.ipynb` and `4.3 feature_selection.ipynb` respectively
+Keep it in zipped form
+
+Place it in  `data/raw/` folder
 
 ## Setup
 
@@ -26,14 +28,23 @@ py -3 -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
+## Start Jupyter
+
+With the environment activated, from the project root:
+
+```bash
+jupyter notebook
+```
+
+This opens Jupyter in your browser, using the library versions from `requirements.txt`. (Alternatively, open the folder in VS Code and select the `.venv` kernel.)
+
 ## Run the notebooks
-The recommended order is:
-- `3.1 exploration.ipynb`
+The order is:
 - `3.2 preprocessing.ipynb`
-- `4.1 clustering.ipynb`
-- `4.2 outlier_detection.ipynb`
-- `4.3 feature_selection.ipynb`
-- `4.4 classification.ipynb`
+- `3.1 exploration.ipynb`
+- `4 modeling.ipynb`
+
+(3.2 runs before 3.1 as 3.1 compares cleaned to raw data)
 
 ## Deactivate the environment
 
